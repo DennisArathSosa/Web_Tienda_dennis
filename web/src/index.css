@@ -1,0 +1,32 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+:root {
+  font-family: "Instrument Sans", "Segoe UI", system-ui, -apple-system, sans-serif;
+  line-height: 1.5;
+  color: #0d0d1a;
+  background: #f0f1f7;
+  color-scheme: light;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  display: block;
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
+
+::selection {
+  background: #e6fb4f;
+  color: #0d0d1a;
+}
